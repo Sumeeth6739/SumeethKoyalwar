@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! I am SUMEETH an enthusiastic Full Stack Developer from India.</h2>
+<h2 align="left">Hi 👋! I am SUMEETH an enthusiastic Full Stack Developer from Hyderabad,India.</h2>
 
 ###
 
